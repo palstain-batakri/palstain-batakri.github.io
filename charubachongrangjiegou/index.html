@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>插入八重_插入八重工艺介绍_八重结构应用解析</title>
+<meta name="description" content="插入八重专注八重插入结构与工艺方案，介绍八重排列方式、材料选择、应用场景与养护要点，帮助用户快速了解插入八重。">
+<meta name="keywords" content="插入八重,八重工艺,八重结构,插入方案">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.charubishi.cn/">
+<style>
+:root{
+  --primary:#1f5f6b;
+  --primary-dark:#154650;
+  --accent:#d07a3f;
+  --ink:#20303a;
+  --muted:#5d6f78;
+  --line:#d7e2e4;
+  --bg:#f4f8f8;
+  --surface:#ffffff;
+  --soft:#e8f1f1;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(24,56,62,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+::selection{background:#cfe5e7;color:#102a31}
+.container{width:min(1160px,92%);margin-inline:auto}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.08em;color:var(--primary-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.35rem .7rem;cursor:pointer
+}
+.site-nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.site-nav a{
+  padding:.42rem .72rem;border-radius:9px;color:var(--muted);font-weight:600;
+  transition:.2s ease
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--soft);color:var(--primary-dark)}
+.hero{
+  padding:clamp(3rem,7vw,6rem) 0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(208,122,63,.16),transparent 34%),
+    linear-gradient(135deg,#eff8f8 0%,#dceeee 55%,#f7fbfb 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.eyebrow{display:inline-block;color:var(--primary-dark);background:#d2e9eb;border:1px solid #bcdbde;border-radius:999px;padding:.25rem .8rem;font-size:.82rem;font-weight:700;letter-spacing:.06em}
+h1{font-size:clamp(2.1rem,4.4vw,4rem);line-height:1.14;margin:.9rem 0 1rem;letter-spacing:.02em;color:#153e47}
+.hero p{color:#405963;max-width:56ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:0;border-radius:12px;padding:.72rem 1.15rem;font-weight:700;cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(31,95,107,.22)}
+.btn-primary:hover{background:var(--primary-dark)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border:1px solid #bdd6d9}
+.hero-art{
+  position:relative;padding:1rem;background:#fff;border-radius:24px;box-shadow:var(--shadow);
+  transform:rotate(1.2deg)
+}
+.hero-art img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-note{
+  position:absolute;right:-8px;bottom:22px;background:#173f48;color:#fff;padding:.6rem .85rem;
+  border-radius:12px;font-size:.82rem;box-shadow:0 8px 20px rgba(0,0,0,.16)
+}
+main section{padding:clamp(2.6rem,6vw,5rem) 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.55rem,2.6vw,2.35rem);line-height:1.25;margin:.25rem 0 .55rem;color:#153e47}
+.section-head p{margin:0;color:var(--muted);max-width:72ch}
+.kicker{color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.overview{background:var(--surface);border-block:1px solid var(--line)}
+.overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;align-items:start}
+.lead{font-size:1.08rem;color:#334c55}
+.fact-list{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.2rem 0 0}
+.fact{background:var(--soft);border:1px solid #cfe0e2;border-radius:14px;padding:1rem}
+.fact strong{display:block;font-size:1.3rem;color:var(--primary-dark)}
+.fact span{font-size:.84rem;color:var(--muted)}
+figure{margin:0}
+figure .frame{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+figcaption{font-size:.84rem;color:var(--muted);padding-top:.55rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b8d3d7}
+.card h3{margin:.2rem 0 .5rem;color:#163f49}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.icon{
+  width:44px;height:44px;display:grid;place-items:center;border-radius:12px;
+  background:#e1f0f1;color:var(--primary-dark);font-weight:800;font-size:1.05rem
+}
+.process{background:linear-gradient(180deg,#edf5f5,#f8fbfb)}
+.process-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}
+.steps{display:grid;gap:.75rem;counter-reset:step}
+.step{
+  display:grid;grid-template-columns:44px 1fr;gap:.9rem;padding:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:14px;align-items:start
+}
+.step:before{
+  counter-increment:step;content:counter(step);display:grid;place-items:center;
+  width:40px;height:40px;border-radius:50%;background:var(--primary);color:#fff;font-weight:800
+}
+.step h3{margin:.1rem 0 .2rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+.material-panel{background:#fff;border-radius:20px;padding:1rem;box-shadow:var(--shadow)}
+.material-panel img{border-radius:14px}
+.app-search{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.app-search input{
+  flex:1;min-width:220px;border:1px solid #bfd4d7;border-radius:11px;padding:.65rem .85rem;
+  background:#fff;color:var(--ink)
+}
+.filter-row{display:flex;gap:.55rem;flex-wrap:wrap}
+.chip{
+  border:1px solid #bfd4d7;background:#fff;color:var(--muted);border-radius:999px;
+  padding:.38rem .8rem;cursor:pointer;font-weight:700;transition:.2s ease
+}
+.chip:hover{background:var(--soft)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.05rem}
+.app-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s ease}
+.app-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.app-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.app-body{padding:1rem}
+.app-body h3{margin:.1rem 0 .4rem;font-size:1.03rem}
+.app-body p{margin:0;color:var(--muted);font-size:.9rem}
+.empty{display:none;grid-column:1/-1;text-align:center;padding:2rem;color:var(--muted);background:#fff;border:1px dashed #bfd4d7;border-radius:14px}
+.badges{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem}
+.badge{font-size:.76rem;color:var(--primary-dark);background:#e2f0f1;border-radius:999px;padding:.18rem .55rem;font-weight:700}
+.quality{background:#153f48;color:#eaf3f3}
+.quality .section-head h2{color:#fff}
+.quality .section-head p{color:#bfdcdf}
+.quality .kicker{color:#f0a56d}
+.quality-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.quality-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:1.1rem}
+.quality-item h3{color:#fff;margin:.1rem 0 .45rem;font-size:1.05rem}
+.quality-item p{color:#c9e1e3;margin:0;font-size:.9rem}
+.qa{background:#fff;border-top:1px solid var(--line)}
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+.faq{background:#f8fbfb;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq summary{cursor:pointer;padding:.9rem 1rem;font-weight:800;color:#173f48;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--accent);font-size:1.25rem;line-height:1}
+.faq[open] summary:after{content:"–"}
+.faq p{margin:0;padding:0 1rem 1rem;color:var(--muted)}
+.tools{background:#eef6f6;border-top:1px solid var(--line)}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.tool-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.2rem;box-shadow:0 4px 16px rgba(24,56,62,.06)}
+.tool-card h3{margin:.1rem 0 .45rem}
+.tool-card p{color:var(--muted);margin:.2rem 0 .9rem;font-size:.93rem}
+.tool-actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.icon-btn{
+  border:1px solid #bfd4d7;background:#fff;border-radius:10px;padding:.5rem .72rem;
+  cursor:pointer;font-weight:700;color:var(--primary-dark);transition:.2s ease
+}
+.icon-btn:hover{background:var(--soft);transform:translateY(-1px)}
+.icon-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tip{min-height:1.5em;color:var(--primary-dark);font-size:.86rem;margin-top:.65rem}
+.site-footer{background:#102b32;color:#c4dadd;padding:2.5rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.5rem}
+.site-footer h3{color:#fff;margin:.2rem 0 .6rem;font-size:1rem}
+.site-footer p,.site-footer li{color:#b3ccd0;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#91afb4}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.18);
+  opacity:0;pointer-events:none;transition:.25s ease
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,18px);z-index:80;
+  background:#153f48;color:#fff;border-radius:10px;padding:.65rem .95rem;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s ease;box-shadow:0 10px 24px rgba(0,0,0,.2)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .hero-grid,.overview-grid,.process-grid,.tool-grid{grid-template-columns:1fr}
+  .cards,.app-grid{grid-template-columns:repeat(2,1fr)}
+  .quality-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{padding:.65rem 0}
+  .nav-toggle{display:inline-flex;align-items:center}
+  .site-nav{
+    display:none;position:absolute;left:4%;right:4%;top:100%;background:#fff;
+    border:1px solid var(--line);border-radius:14px;padding:.65rem;box-shadow:var(--shadow);
+    flex-direction:column;align-items:stretch
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.7rem .8rem}
+  .cards,.app-grid,.quality-grid,.fact-list,.footer-grid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0}
+  .hero-art{transform:none}
+  .hero-note{right:12px}
+  .fact-list{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:480px){
+  .fact-list{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"插入八重",
+  "url":"https://www.charubishi.cn/",
+  "logo":"https://www.charubishi.cn/logo.png",
+  "description":"插入八重专注八重插入结构与工艺方案，提供八重排列解析、应用场景与养护建议。",
+  "foundingDate":"2018",
+  "areaServed":"中国",
+  "sameAs":[]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="插入八重官网首页">插入<span>八重</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#overview">品牌概述</a>
+      <a href="#value">结构价值</a>
+      <a href="#process">工艺解析</a>
+      <a href="#scenes">应用场景</a>
+      <a href="#quality">品质标准</a>
+      <a href="#faq">常见问题</a>
+      <a href="#tools">互动工具</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">专注八重结构 · 稳定插入方案</span>
+        <h1>插入八重：让结构更稳定、工艺更清晰的八重插入方案</h1>
+        <p>插入八重围绕八重排列、插入深度与材料协同建立完整方法体系，从前期选型到现场装配，再到后期养护，为不同场景提供可验证、可复用的八重插入参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#process">查看插入八重工艺</a>
+          <a class="btn btn-ghost" href="#scenes">浏览应用场景</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80" alt="插入八重结构在装配现场的排列示意">
+        <figcaption>插入八重结构在现场装配中的排列状态</figcaption>
+        <span class="hero-note">八重协同 · 稳定插入</span>
+      </figure>
+    </div>
+  </section>
+
+  <section class="overview" id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2>品牌概述：理解插入八重的基本逻辑</h2>
+        <p>插入八重不是简单的数量叠加，而是围绕受力路径、连接界面和后期维护建立的系统化插入方法。</p>
+      </div>
+      <div class="overview-grid">
+        <div>
+          <p class="lead">在装配与结构设计领域，插入八重强调“八重单元协同工作”。通过合理分配八重位置、控制插入角度和插入深度，使结构在长期使用中保持稳定。相比单一插入方式，插入八重更关注整体一致性，也更适合复杂界面与重复安装场景。</p>
+          <p>插入八重的核心在于：让每一重插入承担明确职责，同时避免相邻单元互相干扰。前期需要根据材料厚度、连接强度和预期使用频率进行判断，后期则通过检查和维护延长使用寿命。</p>
+          <div class="fact-list">
+            <div class="fact"><strong>8 重</strong><span>八重单元协同结构</span></div>
+            <div class="fact"><strong>3 类</strong><span>选型与适配判断维度</span></div>
+            <div class="fact"><strong>5 步</strong><span>插入八重标准工艺路径</span></div>
+          </div>
+        </div>
+        <figure>
+          <div class="frame">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80" alt="插入八重设计中的材料与结构细节">
+          </div>
+          <figcaption>插入八重方案中的材料与连接细节观察</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Value</span>
+        <h2>插入八重的结构价值</h2>
+        <p>从稳定性、适配性与维护效率三个方向，看插入八重为何适合长期使用场景。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">稳</div>
+          <h3>受力更均衡</h3>
+          <p>插入八重通过八重单元的分散布置，减少单点集中受力。合理的插入八重排列有助于提升整体稳定性，降低局部松动风险。</p>
+        </article>
+        <article class="card">
+          <div class="icon">适</div>
+          <h3>适配范围更广</h3>
+          <p>插入八重可根据不同厚度、不同材质和不同安装条件进行调整。无论是新建装配还是后期改造，插入八重都能提供清晰的选型依据。</p>
+        </article>
+        <article class="card">
+          <div class="icon">护</div>
+          <h3>维护更直观</h3>
+          <p>插入八重的每一重位置都有明确标识和检查顺序，维护人员可以快速定位问题单元，减少反复拆装带来的额外损耗。</p>
+        </article>
+        <article class="card">
+          <div class="icon">准</div>
+          <h3>定位更准确</h3>
+          <p>插入八重强调孔位与插入深度的统一控制。准确的定位能减少返工，让八重结构在安装后保持预期状态。</p>
+        </article>
+        <article class="card">
+          <div class="icon">复</div>
+          <h3>可重复施工</h3>
+          <p>插入八重流程具备可复制性。同一套插入八重方法经过验证后，可在相似项目中重复使用，提高施工一致性。</p>
+        </article>
+        <article class="card">
+          <div class="icon">清</div>
+          <h3>记录更清楚</h3>
+          <p>插入八重过程中的检查记录、材料批次和插入参数便于归档，为后续维护与质量追溯提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>插入八重工艺解析：从选型到验收</h2>
+        <p>插入八重的实施需要按顺序推进。以下五步覆盖常见项目中的关键节点，便于团队统一理解。</p>
+      </div>
+      <div class="process-grid">
+        <div class="steps">
+          <article class="step">
+            <div>
+              <h3>需求确认与界面检查</h3>
+              <p>先确认使用场景、材质条件和预期荷载，检查连接界面是否平整。插入八重的前期判断越充分，后续返工越少。</p>
+            </div>
+          </article>
+          <article class="step">
+            <div>
+              <h3>八重位置规划</h3>
+              <p>根据结构边界和受力方向确定八重单元的位置。插入八重规划应避免过密或偏置，保证各位置之间留出合理间距。</p>
+            </div>
+          </article>
+          <article class="step">
+            <div>
+              <h3>深度与角度控制</h3>
+              <p>控制插入八重的深度和角度是稳定性的关键。应使用统一基准进行测量，并在试装阶段确认插入八重是否存在偏斜。</p>
+            </div>
+          </article>
+          <article class="step">
+            <div>
+              <h3>装配与固定</h3>
+              <p>按既定顺序完成八重单元装配，确保连接件位置正确。插入八重过程中应避免强行敲击，防止界面受损。</p>
+            </div>
+          </article>
+          <article class="step">
+            <div>
+              <h3>复查与验收</h3>
+              <p>检查八重排列是否一致、插入深度是否达标，并记录关键参数。插入八重验收完成后，再进入后续使用与维护阶段。</p>
+            </div>
+          </article>
+        </div>
+        <figure class="material-panel">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80" alt="插入八重工艺中的测量与装配现场">
+          <figcaption>插入八重装配阶段的测量与复核</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Scenes</span>
+        <h2>插入八重应用场景</h2>
+        <p>通过关键词筛选，快速查看插入八重在不同使用环境中的关注重点。</p>
+      </div>
+      <div class="app-search">
+        <label for="sceneSearch" class="sr-only" style="position:absolute;left:-9999px">搜索插入八重应用场景</label>
+        <input id="sceneSearch" type="search" placeholder="搜索场景、材料或工艺关键词">
+        <div class="filter-row" role="group" aria-label="场景标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="新建">新建</button>
+          <button class="chip" data-filter="改造">改造</button>
+          <button class="chip" data-filter="维护">维护</button>
+        </div>
+      </div>
+      <div class="app-grid" id="appGrid">
+        <article class="app-card" data-tags="新建 金属 稳定">
+          <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80" alt="插入八重用于新建金属结构的安装场景">
+          <div class="app-body">
+            <h3>新建金属结构</h3>
+            <p>在新建项目中，插入八重用于统一定位和连接。重点控制八重间距与插入深度，确保后期拆卸和调整的空间。</p>
+            <div class="badges"><span class="badge">新建</span><span class="badge">金属</span></div>
+          </div>
+        </article>
+        <article class="app-card" data-tags="改造 板材 扩容">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80" alt="插入八重用于板材改造的加固施工">
+          <div class="app-body">
+            <h3>板材连接改造</h3>
+            <p>既有板材改造中，插入八重需要避开原有孔位和薄弱区域。通过八重重新排布，提升连接面的整体一致性。</p>
+            <div class="badges"><span class="badge">改造</span><span class="badge">板材</span></div>
+          </div>
+        </article>
+        <article class="app-card" data-tags="维护 检查 巡检">
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80" alt="插入八重系统的日常维护与巡检">
+          <div class="app-body">
+            <h3>日常维护巡检</h3>
+            <p>维护阶段重点检查八重是否松动、是否出现偏位。插入八重检查记录应包含位置编号、状态描述和处理建议。</p>
+            <div class="badges"><span class="badge">维护</span><span class="badge">检查</span></div>
+          </div>
+        </article>
+        <article class="app-card" data-tags="新建 台面 精密">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" alt="插入八重用于精密台面的固定方式">
+          <div class="app-body">
+            <h3>精密台面固定</h3>
+            <p>精密台面对平整度要求较高，插入八重需采用统一基准。合理控制八重深度，避免局部应力集中影响表面。</p>
+            <div class="badges"><span class="badge">新建</span><span class="badge">精密</span></div>
+          </div>
+        </article>
+        <article class="app-card" data-tags="改造 界面 复用">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="插入八重在可复用连接界面中的应用">
+          <div class="app-body">
+            <h3>可复用连接界面</h3>
+            <p>可拆卸场景中，插入八重方便重复安装。每次复用前应检查八重孔位是否变形，必要时更换对应连接件。</p>
+            <div class="badges"><span class="badge">改造</span><span class="badge">复用</span></div>
+          </div>
+        </article>
+        <article class="app-card" data-tags="维护 记录 追溯">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="插入八重维护记录与质量追溯">
+          <div class="app-body">
+            <h3>质量追溯与归档</h3>
+            <p>将插入八重的参数、批次和检查结果统一归档，便于后续追溯。清晰的记录让维护工作更有依据。</p>
+            <div class="badges"><span class="badge">维护</span><span class="badge">记录</span></div>
+          </div>
+        </article>
+        <div class="empty" id="emptyState">没有找到匹配的插入八重场景，请尝试其他关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quality" id="quality">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Quality</span>
+        <h2>插入八重品质标准</h2>
+        <p>稳定的插入八重方案，需要从材料、工艺、记录和使用四个维度共同保障。</p>
+      </div>
+      <div class="quality-grid">
+        <article class="quality-item">
+          <h3>材料一致性</h3>
+          <p>插入八重所用材料应符合项目要求，同一批次保持规格一致，减少因材料差异带来的插入偏差。</p>
+        </article>
+        <article class="quality-item">
+          <h3>工艺可复核</h3>
+          <p>每个八重单元的位置、深度和角度都应可复核。插入八重工艺记录应简洁明确，方便现场快速核对。</p>
+        </article>
+        <article class="quality-item">
+          <h3>验收有依据</h3>
+          <p>插入八重验收应围绕排列整齐度、连接牢固度与外观完整度展开，形成可执行的检查清单。</p>
+        </article>
+        <article class="quality-item">
+          <h3>维护有周期</h3>
+          <p>根据使用频率设置插入八重检查周期，重点关注高负荷位置，及时处理松动与偏位问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="qa" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>插入八重常见问题</h2>
+        <p>以下问题覆盖插入八重选型、施工与维护中的高频疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>插入八重与普通插入方式有什么区别？</summary>
+          <p>插入八重更强调八重单元之间的协同。它通过统一排列和深度控制，减少单点受力，让结构在长期使用中保持稳定，也便于后期检查。</p>
+        </details>
+        <details class="faq">
+          <summary>插入八重应如何确定位置和间距？</summary>
+          <p>插入八重的位置应结合结构边界、受力方向和材料厚度确定。间距需要保证八重单元互不干扰，同时留出检视和调整空间。</p>
+        </details>
+        <details class="faq">
+          <summary>插入八重施工中最容易忽略什么？</summary>
+          <p>最常见的是基准不统一和记录不完整。插入八重前应统一测量基准，施工后记录位置与状态，避免后续维护缺少依据。</p>
+        </details>
+        <details class="faq">
+          <summary>插入八重需要多久检查一次？</summary>
+          <p>可根据使用频率和负荷情况安排检查。高频使用场景建议缩短插入八重检查周期，重点观察八重单元是否松动或偏位。</p>
+        </details>
+        <details class="faq">
+          <summary>插入八重能否用于既有项目改造？</summary>
+          <p>可以。插入八重改造前需检查原有孔位和材料状态，避开薄弱区域，并重新规划八重单元位置，确保改造后的结构稳定。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools" id="tools">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Tools</span>
+        <h2>插入八重互动工具</h2>
+        <p>收藏、点赞与复制链接，便于保存插入八重资料并与团队共享。</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-card">
+          <h3>插入八重资料收藏</h3>
+          <p>点击收藏后，按钮会切换状态，方便记录当前页面。</p>
+          <div class="tool-actions">
+            <button class="icon-btn" id="favBtn" aria-pressed="false">收藏插入八重</button>
+            <button class="icon-btn" id="likeBtn" aria-pressed="false">点赞 <span id="likeCount">128</span></button>
+          </div>
+          <div class="tip" id="toolTip" aria-live="polite"></div>
+        </article>
+        <article class="tool-card">
+          <h3>分享与复制链接</h3>
+          <p>复制当前页面链接，或查看分享提示，便于在团队内传递插入八重方案。</p>
+          <div class="tool-actions">
+            <button class="icon-btn" id="copyBtn">复制链接</button>
+            <button class="icon-btn" id="shareBtn">分享提示</button>
+          </div>
+          <div class="tip" id="shareTip" aria-live="polite"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>插入八重</h3>
+        <p>专注八重插入结构、工艺解析与应用参考，为新建、改造及维护场景提供清晰可靠的插入八重方法。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">品牌概述</a></li>
+          <li><a href="#process">工艺解析</a></li>
+          <li><a href="#scenes">应用场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>插入八重资料页</li>
+          <li>更新日期：2026/12/3</li>
+          <li>关键词：插入八重</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 插入八重。保留所有权利。</span>
+      <span>八重结构与插入工艺信息参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const navToggle = document.getElementById('navToggle');
+const siteNav = document.getElementById('siteNav');
+navToggle.addEventListener('click', () => {
+  const open = siteNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  navToggle.textContent = open ? '关闭' : '菜单';
+});
+document.querySelectorAll('.site-nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+});
+
+const sceneSearch = document.getElementById('sceneSearch');
+const chips = document.querySelectorAll('.chip');
+const appCards = document.querySelectorAll('.app-card');
+const emptyState = document.getElementById('emptyState');
+let activeFilter = 'all';
+
+function filterScenes(){
+  const q = sceneSearch.value.trim().toLowerCase();
+  let visible = 0;
+  appCards.forEach(card => {
+    const text = (card.innerText + ' ' + card.dataset.tags).toLowerCase();
+    const tagMatch = activeFilter === 'all' || card.dataset.tags.includes(activeFilter);
+    const queryMatch = !q || text.includes(q);
+    const show = tagMatch && queryMatch;
+    card.style.display = show ? '' : 'none';
+    if(show) visible++;
+  });
+  emptyState.style.display = visible ? 'none' : 'block';
+}
+sceneSearch.addEventListener('input', filterScenes);
+chips.forEach(chip => {
+  chip.addEventListener('click', () => {
+    chips.forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+    activeFilter = chip.dataset.filter;
+    filterScenes();
+  });
+});
+
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+}
+
+const favBtn = document.getElementById('favBtn');
+const likeBtn = document.getElementById('likeBtn');
+const likeCount = document.getElementById('likeCount');
+const toolTip = document.getElementById('toolTip');
+const shareTip = document.getElementById('shareTip');
+
+favBtn.addEventListener('click', () => {
+  const pressed = favBtn.getAttribute('aria-pressed') === 'true';
+  favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+  favBtn.textContent = pressed ? '收藏插入八重' : '已收藏插入八重';
+  toolTip.textContent = pressed ? '已取消收藏。' : '已收藏当前插入八重资料。';
+  showToast(pressed ? '已取消收藏' : '已收藏插入八重');
+});
+
+let liked = false;
+likeBtn.addEventListener('click', () => {
+  liked = !liked;
+  likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+  likeCount.textContent = liked ? '129' : '128';
+  toolTip.textContent = liked ? '感谢点赞，已记录你的选择。' : '已取消点赞。';
+  showToast(liked ? '点赞成功' : '已取消点赞');
+});
+
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  const url = window.location.href;
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(url);
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
+    shareTip.textContent = '链接已复制，可以粘贴分享插入八重资料。';
+    showToast('链接已复制');
+  } catch (e) {
+    shareTip.textContent = '复制失败，请手动复制地址栏链接。';
+    showToast('复制失败，请手动复制');
+  }
+});
+
+document.getElementById('shareBtn').addEventListener('click', () => {
+  const text = '插入八重：八重结构、工艺与应用场景参考';
+  if (navigator.share) {
+    navigator.share({ title: '插入八重', text, url: window.location.href }).catch(() => {});
+  }
+  shareTip.textContent = '可将当前页面链接分享给团队，便于共同查看插入八重内容。';
+  showToast('已生成分享提示');
+});
+
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  toTop.classList.toggle('show', window.scrollY > 420);
+}, { passive: true });
+toTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+</body>
+</html>
